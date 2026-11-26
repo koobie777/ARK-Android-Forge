@@ -1,5 +1,8 @@
 # 🛰️ ARKFORGE - The ARK Ecosystem Android Development Module
 
+History: [CHANGELOG.md](CHANGELOG.md).
+
+
 <div align="center">
   
   ```
